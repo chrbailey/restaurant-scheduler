@@ -19,7 +19,7 @@
     "@react-navigation/native": "^7.0.0",
     "@restaurant-scheduler/shared": "workspace:*",
     "@tanstack/react-query": "^5.0.0",
-    "axios": "^1.7.0",
+    "axios": "^1.22.0",
     "date-fns": "^4.0.0",
     "expo": "~52.0.0",
     "expo-constants": "~17.0.0",
